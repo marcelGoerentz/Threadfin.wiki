@@ -1,3 +1,5 @@
+This page is a work in progress.
+
 You can add m3u/m3u8 playlists to Threadfin by clicking **New** and selecting the M3U playlist type, then press **Next**.   
 Give your playlist a name of your choice, a simple description, and link to the playlist file either by file path or URL.   
 If you have multiple clients, you will want to set the number of Tuner / Streams above 1 (Max of 20) to allow for multiple clients to watch channels in the same playlist.  
