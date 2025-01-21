@@ -5,3 +5,8 @@ This wiki contains all the information you need to use and configure Threadfin e
 ## Table of Contents
 - [Introduction](Home)  
 - [Threadfin API](API)  
+- [Playlists](Playlists)  
+- [XMLTV Files](XMLTV-Files)  
+- [Filters](Filters)  
+- [Mapping](Mapping)  
+- [Settings](Settings)  
