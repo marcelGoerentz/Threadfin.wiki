@@ -64,3 +64,10 @@ Commands list:
 - updateHDHR
 - updateXMLTV
 - updateXEPG
+
+Example API command "getCurrentlyUsedChannels"
+Use this to show active playlists, which channels in that playlist are being watched and how many active client connections each watched channel has.
+```
+curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"getCurrentlyUsedChannels\"}" http://localhost:34400/api/
+```
+Alternatively, you can of course execute these commands from a different computer by using the Threadfin DVR IP, assuming you have your network configured for that.
