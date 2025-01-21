@@ -1,6 +1,6 @@
 # Welcome to the Threadfin Wiki!
 
-This wiki contains all the information you need to use and configure Threadfin effectively. Use the links below to navigate through the available pages.
+This wiki aims to contain all the information you will need to configure and use Threadfin effectively. Use the links below to navigate through the available pages.
 
 ## Table of Contents
 - [Introduction](Home)  
