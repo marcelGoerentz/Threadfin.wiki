@@ -65,7 +65,7 @@ Commands list:
 - updateXMLTV
 - updateXEPG
 
-Example API command "getCurrentlyUsedChannels"
+**Example API command "getCurrentlyUsedChannels"**
 
 Use this to show active playlists, which channels in that playlist are being watched and how many active client connections each watched channel has.
 ```
