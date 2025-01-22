@@ -97,7 +97,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 
 ---
 
-**API (with authentication):**
+**API (with authentication):**  
 **Requirements**:
 - API must be enabled in the settings.
 - Authentication must be enabled in the settings.
