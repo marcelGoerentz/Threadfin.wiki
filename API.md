@@ -28,7 +28,6 @@ Response:
 
 ```
 {
-  "status": true,
   "token": "U0T-NTSaigh-RlbkqERsHvUpgvaaY2dyRGuwIIvv"
 }
 ```
@@ -123,7 +122,6 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"login\",\"userna
 **Response:**  
 ```json
 {
-  "status": true,
   "token": "U0T-NTSaigh-RlbkqERsHvUpgvaaY2dyRGuwIIvv"
 }
 ```
