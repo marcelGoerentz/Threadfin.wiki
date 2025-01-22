@@ -200,5 +200,3 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"getCurrentlyUsed
 
 ### Notes:
 - You can execute these commands from a different computer by replacing `localhost` with the Threadfin DVR’s IP address. Ensure your network is configured correctly to allow access.
-
-Let me know if there are additional commands or sections you'd like to include!
