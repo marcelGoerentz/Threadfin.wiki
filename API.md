@@ -82,10 +82,9 @@ Alternatively, you can of course execute these commands from a different compute
 
 **API (without authentication):**
 - **Requirement**: API must be enabled within the settings.  
-- **Example API request with `curl`**:  
 
-**Getting the Status:**
-For Unix/Linux/macOS:
+**Getting the Status:**   
+For Unix/Linux/macOS:   
 ```bash
 curl -X POST -H "Content-Type: application/json" -d '{"cmd":"status"}' http://localhost:34400/api/
 ```
@@ -131,7 +130,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"login\",\"userna
 }
 ```
 
-**Step 2: Requesting the Status**
+**Step 2: Getting the Status**  
 **Request:**  
 For Unix/Linux/macOS:
 ```bash
