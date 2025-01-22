@@ -98,10 +98,10 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 ---
 
 **API (with authentication):**
-- **Requirements**:
-  1. API must be enabled in the settings.
-  2. Authentication must be enabled in the settings.
-  3. The user must have the appropriate rights to perform API requests.  
+**Requirements**:
+- API must be enabled in the settings.
+- Authentication must be enabled in the settings.
+- The user must have the appropriate rights to perform API requests.  
 
 **Important**:  
 - After every API request, a new token is generated.  
