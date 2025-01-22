@@ -76,11 +76,11 @@ Alternatively, you can of course execute these commands from a different compute
 
 # Threadfin API Alternate Version
 
-### API (without authentication):
+**API (without authentication):**
 - **Requirement**: API must be enabled within the settings.  
 - **Example API request with `curl`**:  
 
-#### Getting the Status:
+**Getting the Status:**
 For Unix/Linux/macOS:
 ```bash
 curl -X POST -H "Content-Type: application/json" -d '{"cmd":"status"}' http://localhost:34400/api/
@@ -93,7 +93,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 
 ---
 
-### API (with authentication):
+**API (with authentication):**
 - **Requirements**:
   1. API must be enabled in the settings.
   2. Authentication must be enabled in the settings.
@@ -106,9 +106,9 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 
 ---
 
-#### Example API Request (with authentication):
+**Example API Request (with authentication):**
 
-##### Step 1: Login  
+**Step 1: Login**  
 **Request:**  
 For Unix/Linux/macOS:
 ```bash
@@ -128,7 +128,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"login\",\"userna
 }
 ```
 
-##### Step 2: Requesting the Status
+**Step 2: Requesting the Status**
 **Request:**  
 For Unix/Linux/macOS:
 ```bash
