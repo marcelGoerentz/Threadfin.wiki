@@ -41,17 +41,22 @@ Response:
 
 ```
 {
-  "epg.source": "XEPG",
-  "status": true,
-  "streams.active": 7,
-  "streams.all": 63,
-  "streams.xepg": 2,
-  "token": "mXiG1NE1MrTXDtyh7PxRHK5z8iPI_LzxsQmY-LFn",
-  "url.dvr": "localhost:34400",
-  "url.m3u": "http://localhost:34400/m3u/threadfin.m3u",
-  "url.xepg": "http://localhost:34400/xmltv/threadfin.xml",
-  "version.api": "1.1.0",
-  "version.threadfin": "1.3.0"
+  "systemInfo": {
+    "appVersion": "1.8.0(29)",
+    "apiVersion": "2.0.0",
+    "epgSource": "XEPG",
+    "systemURLs": {
+      "dvr": "localhost:34400",
+      "m3u": "http://localhost:34400/m3u/threadfin.m3u",
+      "xepg": "http://localhost:34400/xmltv/threadfin.xml"
+    },
+    "channelInfo": {
+      "activeChannels": 185,
+      "allChannels": 2049,
+      "xepgChannels": 46
+    }
+  },
+  "token": "mXiG1NE1MrTXDtyh7PxRHK5z8iPI_LzxsQmY-LFn"
 }
 ```
 
@@ -141,17 +146,22 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\",\"token
 **Response:**  
 ```json
 {
-  "epg.source": "XEPG",
-  "status": true,
-  "streams.active": 7,
-  "streams.all": 63,
-  "streams.xepg": 2,
-  "token": "mXiG1NE1MrTXDtyh7PxRHK5z8iPI_LzxsQmY-LFn",
-  "url.dvr": "localhost:34400",
-  "url.m3u": "http://localhost:34400/m3u/threadfin.m3u",
-  "url.xepg": "http://localhost:34400/xmltv/threadfin.xml",
-  "version.api": "1.1.0",
-  "version.threadfin": "1.3.0"
+  "systemInfo": {
+    "appVersion": "1.8.0(29)",
+    "apiVersion": "2.0.0",
+    "epgSource": "XEPG",
+    "systemURLs": {
+      "dvr": "localhost:34400",
+      "m3u": "http://localhost:34400/m3u/threadfin.m3u",
+      "xepg": "http://localhost:34400/xmltv/threadfin.xml"
+    },
+    "channelInfo": {
+      "activeChannels": 185,
+      "allChannels": 2049,
+      "xepgChannels": 46
+    }
+  },
+  "token": "mXiG1NE1MrTXDtyh7PxRHK5z8iPI_LzxsQmY-LFn"
 }
 ```
 
