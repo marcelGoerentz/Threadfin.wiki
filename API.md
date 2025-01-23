@@ -10,12 +10,28 @@
 
 The Threadfin API is useful for controlling Threadfin outside of the web GUI. It must first be enabled in the [Settings](Settings) page.  
 It is currently the only way to fetch data on what channels are actively being watched and how many clients are connected to each channel.  
-Below you will find instructions on how to enable the API and use it from your terminal.
+Below you will find instructions on how to enable the API and use it from your terminal.  
+
+---
+
+## Commands List:
+The following commands can be used with the Threadfin API:  
+- `status`
+- `login`
+- `getCurrentlyUsedChannels`
+- `updateM3U`
+- `updateHDHR`
+- `updateXMLTV`
+- `updateXEPG`  
+
+---
 
 **API (without authentication):**
 - **Requirement**: API must be enabled within the settings page.  
 
-**Getting the Status:**   
+---
+
+**Example API Request: Getting the Status (without authentication):**   
 For Unix/Linux/macOS:   
 ```bash
 curl -X POST -H "Content-Type: application/json" -d '{"cmd":"status"}' http://localhost:34400/api/
@@ -32,27 +48,28 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 **Requirements**:
 - API must be enabled within the settings page.
 - WEB Authentication must be enabled in the settings page.
-- The user must have the appropriate rights to perform API requests.  
+- After enabling WEB Authentication, you will need to enable API Authentication below it as well. Refreshing the page may be necessary.
+- The User must have the appropriate rights to perform API requests. Go to the newly created **Users** page and grant your user access to the API.  
 
 **Important**:  
 - After every API request, a new token is generated.  
 - Tokens are valid for 60 minutes and can only be used once.  
-- Each API response contains a new token for the next request.
+- Each API response contains a new token at the bottom of the response, to be used for the next request.  
 
 ---
 
-**Example API Request (with authentication):**
+**Example API Request: Login and getting the Status (with authentication):**
 
 **Step 1: Login**  
 **Request:**  
 For Unix/Linux/macOS:
 ```bash
-curl -X POST -H "Content-Type: application/json" -d '{"cmd":"login","username":"plex","password":"123"}' http://localhost:34400/api/
+curl -X POST -H "Content-Type: application/json" -d '{"cmd":"login","username":"ExampleUsername","password":"ExamplePassword"}' http://localhost:34400/api/
 ```
 
 For Windows:
 ```cmd
-curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"login\",\"username\":\"plex\",\"password\":\"123\"}" http://localhost:34400/api/
+curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"login\",\"username\":\"ExampleUsername\",\"password\":\"ExamplePassword\"}" http://localhost:34400/api/
 ```
 
 **Response:**  
@@ -95,18 +112,6 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\",\"token
   "token": "mXiG1NE1MrTXDtyh7PxRHK5z8iPI_LzxsQmY-LFn"
 }
 ```
-
----
-
-## Commands List:
-The following commands can be used with the Threadfin API:
-- `login`
-- `status`
-- `getCurrentlyUsedChannels`
-- `updateM3U`
-- `updateHDHR`
-- `updateXMLTV`
-- `updateXEPG`
 
 ---
 
@@ -199,4 +204,5 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"updateXEPG\"}" h
 - You can execute these commands from a different computer by replacing `localhost` with the Threadfin DVR’s IP address. Ensure your network is configured correctly to allow access.
 - For authenticated commands, ensure you use the latest token from the previous API response.
 - All commands except for `login` are able to be used without **Authentication** being enabled in the Settings page.
+- The `login` command will return an empty response unless **API Authentication** is enabled in the Settings page.
 - If your Threadfin is only available on your local network and you are the only user, setting up authentication and user accounts is not really necessary.
