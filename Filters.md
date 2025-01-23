@@ -1,4 +1,12 @@
-This page is a work in progress.
+This page is a work in progress.    
+
+## Table of Contents
+- [Introduction](Home)  
+- [Threadfin API](API)  
+- [Playlists](Playlists)  
+- [XMLTV Files](XMLTV-Files)  
+- [Mapping](Mapping)  
+- [Settings](Settings)  
 
 **Filters allow you to define which channels should appear in the Mapping page.**   
 

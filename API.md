@@ -1,7 +1,19 @@
-# Threadfin API
+# Threadfin API   
+
+## Table of Contents
+- [Introduction](Home)  
+- [Playlists](Playlists)  
+- [XMLTV Files](XMLTV-Files)  
+- [Filters](Filters)  
+- [Mapping](Mapping)  
+- [Settings](Settings)  
+
+The Threadfin API is useful for controlling Threadfin outside of the web GUI. It must first be enabled in the [Settings](Settings) page.  
+It is currently the only way to fetch data on what channels are actively being watched and how many clients are connected to each channel.  
+Below you will find instructions on how to enable the API and use it from your terminal.
 
 **API (without authentication):**
-- **Requirement**: API must be enabled within the settings.  
+- **Requirement**: API must be enabled within the settings page.  
 
 **Getting the Status:**   
 For Unix/Linux/macOS:   
@@ -18,8 +30,8 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 
 **API (with authentication):**  
 **Requirements**:
-- API must be enabled in the settings.
-- Authentication must be enabled in the settings.
+- API must be enabled within the settings page.
+- WEB Authentication must be enabled in the settings page.
 - The user must have the appropriate rights to perform API requests.  
 
 **Important**:  
