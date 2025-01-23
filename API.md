@@ -14,7 +14,7 @@ It is currently the only way to fetch data on what channels are actively being w
 
 ---
 
-## Commands List:
+## Commands List
 The following commands can be used with the Threadfin API:  
 - `status`
 - `login`
@@ -26,7 +26,7 @@ The following commands can be used with the Threadfin API:
 
 ---
 
-## API (without authentication):    
+## API (without authentication)    
 - **Requirement**: API must be enabled within the settings page.  
 
 ---
@@ -44,7 +44,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 
 ---
 
-## API (with authentication):   
+## API (with authentication)   
 **Requirements**:
 - API must be enabled within the settings page.
 - WEB Authentication must be enabled in the settings page.
@@ -200,7 +200,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"updateXEPG\"}" h
 
 ---
 
-## Notes:
+## Notes
 - You can execute these commands from a different computer by replacing `localhost` with the Threadfin DVR’s IP address. Ensure your network is configured correctly to allow access.
 - For authenticated commands, ensure you use the latest token from the previous API response.
 - All commands except for `login` are able to be used without **Authentication** being enabled in the Settings page.
