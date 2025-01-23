@@ -10,7 +10,7 @@
 
 The Threadfin API is useful for controlling Threadfin outside of the web GUI. It must first be enabled in the [Settings](Settings) page.  
 It is currently the only way to fetch data on what channels are actively being watched and how many clients are connected to each channel.  
-Below you will find instructions on how to enable the API and use it from your terminal.  
+**Below you will find instructions on how to enable the API and use it from your terminal.**    
 
 ---
 
@@ -26,7 +26,7 @@ The following commands can be used with the Threadfin API:
 
 ---
 
-**API (without authentication):**
+## API (without authentication):    
 - **Requirement**: API must be enabled within the settings page.  
 
 ---
@@ -44,7 +44,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 
 ---
 
-**API (with authentication):**  
+## API (with authentication):   
 **Requirements**:
 - API must be enabled within the settings page.
 - WEB Authentication must be enabled in the settings page.
