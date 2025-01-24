@@ -48,8 +48,8 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 **Requirements**:
 - API must be enabled within the settings page.
 - WEB Authentication must be enabled in the settings page.
-- After enabling WEB Authentication, you will need to enable API Authentication below it as well. Refreshing the page may be necessary.
-- The User must have the appropriate rights to perform API requests. Go to the newly created **Users** page and grant your user access to the API.  
+- After enabling WEB Authentication, you will need to enable API Authentication below it as well. Refreshing the page after saving may be necessary.
+- The User must have the appropriate rights to perform API requests. Go to the newly created **Users** page and grant your user account access to the API.  
 
 **Important**:  
 - After every API request, a new token is generated.  
