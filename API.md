@@ -203,6 +203,6 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"updateXEPG\"}" h
 ## Notes
 - You can execute these commands from a different computer by replacing `localhost` with the Threadfin DVR’s IP address. Ensure your network is configured correctly to allow access.
 - For authenticated commands, ensure you use the latest token from the previous API response.
-- All commands except for `login` are able to be used without **Authentication** being enabled in the Settings page.
+- All commands except for `login` are able to be used without **WEB Authentication** being enabled in the Settings page.
 - The `login` command will return an empty response unless **API Authentication** is enabled in the Settings page.
 - If your Threadfin is only available on your local network and you are the only user, setting up authentication and user accounts is not really necessary.
