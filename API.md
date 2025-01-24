@@ -31,7 +31,7 @@ The following commands can be used with the Threadfin API:
 
 ---
 
-**Example API Request: Getting the Status (without authentication):**   
+### Example API Request: Getting the Status (without authentication)   
 For Unix/Linux/macOS:   
 ```bash
 curl -X POST -H "Content-Type: application/json" -d '{"cmd":"status"}' http://localhost:34400/api/
@@ -58,7 +58,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"cmd\":\"status\"}" http:
 
 ---
 
-**Example API Request: Login and getting the Status (with authentication):**
+### Example API Request: Login and getting the Status (with authentication)
 
 **Step 1: Login**  
 **Request:**  
